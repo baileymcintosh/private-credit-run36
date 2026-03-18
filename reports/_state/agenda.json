@@ -1,0 +1,62 @@
+[
+  {
+    "id": "A_79cf3242",
+    "question": "Investigate the geopolitical context, policy responses, and key actors relevant to this research brief.",
+    "owner": "qual",
+    "priority": "high",
+    "difficulty": "complex",
+    "status": "done",
+    "created_by": "planner",
+    "note": "",
+    "created_at": "2026-03-18T21:26:51",
+    "updated_at": "2026-03-18T21:27:15"
+  },
+  {
+    "id": "A_957c8c09",
+    "question": "Fetch market and economic data, produce charts, and quantify the financial and statistical claims.",
+    "owner": "quant",
+    "priority": "high",
+    "difficulty": "simple",
+    "status": "done",
+    "created_by": "planner",
+    "note": "",
+    "created_at": "2026-03-18T21:26:51",
+    "updated_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "A_125b65f1",
+    "question": "What is the actual default rate on direct lending portfolios at Ares, Blue Owl, Blackstone, and HPS?",
+    "owner": "quant",
+    "priority": "high",
+    "difficulty": "complex",
+    "status": "open",
+    "created_by": "quant_builder",
+    "note": "Requires SEC ADV filings, Form 4 disclosures, or BlueOrca/Cliffwater reports. Public bond ETFs insufficient for private credit-specific defaults.",
+    "created_at": "2026-03-18T21:29:20",
+    "updated_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "A_ecf33455",
+    "question": "How much private credit AUM is concentrated in BDCs vs. semi-liquid vehicles vs. closed-end funds?",
+    "owner": "quant",
+    "priority": "high",
+    "difficulty": "complex",
+    "status": "open",
+    "created_by": "quant_builder",
+    "note": "Data source: SEC Investment Company Act filings, Morningstar/Bloomberg AUM databases.",
+    "created_at": "2026-03-18T21:29:20",
+    "updated_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "A_7bdef61f",
+    "question": "What is the distribution of covenant-lite vs. covenant-heavy loans in current private credit portfolios?",
+    "owner": "shared",
+    "priority": "high",
+    "difficulty": "complex",
+    "status": "open",
+    "created_by": "quant_builder",
+    "note": "Structural risk indicator. Requires loan-level data from lenders or third-party credit research.",
+    "created_at": "2026-03-18T21:29:20",
+    "updated_at": "2026-03-18T21:29:20"
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "CLM_525e0a02",
+    "statement": "HYG/LQD spread ratio is 0.7304 as of March 2026, near 2-year lows, indicating tight credit spreads.",
+    "agent_role": "quant_builder",
+    "confidence": 0.95,
+    "materiality": "core",
+    "kind": "data_point",
+    "source_ids": [
+      "SRC_7fded4fb",
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_616e742c",
+    "statement": "HYG/LQD spread ratio YTD change is +1.69%, reflecting spread tightening favorable to borrowers.",
+    "agent_role": "quant_builder",
+    "confidence": 0.95,
+    "materiality": "core",
+    "kind": "market_impact",
+    "source_ids": [
+      "SRC_7fded4fb",
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_94dd7011",
+    "statement": "VIX current level is 25.09, above 2-year mean of 17.86 (41% above), indicating above-average volatility.",
+    "agent_role": "quant_builder",
+    "confidence": 0.95,
+    "materiality": "core",
+    "kind": "data_point",
+    "source_ids": [
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_2b042ea3",
+    "statement": "S&P 500 YTD return is +17.99% with 2-year return of +27.9%, supporting leveraged finance demand.",
+    "agent_role": "quant_builder",
+    "confidence": 0.95,
+    "materiality": "supporting",
+    "kind": "market_impact",
+    "source_ids": [
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_86ae78ce",
+    "statement": "HYG current price is $79.40 with YTD return of +6.62% and 2-year return of +15.1%.",
+    "agent_role": "quant_builder",
+    "confidence": 0.95,
+    "materiality": "supporting",
+    "kind": "data_point",
+    "source_ids": [
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_9e0d0401",
+    "statement": "VIX/HYG-LQD correlation is 0.097, indicating weak relationship; spreads do not move inversely with vol.",
+    "agent_role": "quant_builder",
+    "confidence": 0.9,
+    "materiality": "core",
+    "kind": "comparison",
+    "source_ids": [
+      "SRC_7fded4fb",
+      "SRC_7fded4fb",
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  },
+  {
+    "id": "CLM_c995865d",
+    "statement": "Tight credit spreads and strong equity performance create favorable environment for private credit fundraising and EBITDA growth among borrowers.",
+    "agent_role": "quant_builder",
+    "confidence": 0.85,
+    "materiality": "core",
+    "kind": "risk",
+    "source_ids": [
+      "SRC_7fded4fb",
+      "SRC_7fded4fb",
+      "SRC_7fded4fb"
+    ],
+    "artifact_paths": [
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_spreads_2_year_trend_hyg_.png",
+      "/tmp/projects/private-credit-run36/reports/01_private_credit_context_risk_asset_perfor.png"
+    ],
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "status": "verified",
+    "verification_notes": "Claim has sufficient provenance.",
+    "created_at": "2026-03-18T21:29:20"
+  }
+]

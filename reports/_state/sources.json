@@ -1,0 +1,15 @@
+[
+  {
+    "id": "SRC_7fded4fb",
+    "title": "Yahoo Finance - HYG (iShares High-Yield Bond ETF)",
+    "url": "finance.yahoo.com",
+    "tier": "dataset",
+    "publisher": "Yahoo Finance / iShares",
+    "published_at": "",
+    "summary": "Real-time high-yield bond ETF pricing data used to calculate credit spreads.",
+    "source_type": "dataset",
+    "agent_role": "quant_builder",
+    "report_path": "/tmp/projects/private-credit-run36/reports/20260318_212920_quant_builder_turn02.md",
+    "created_at": "2026-03-18T21:29:20"
+  }
+]
